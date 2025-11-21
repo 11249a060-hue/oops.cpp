@@ -1,0 +1,56 @@
+"Q1. A college wants to store the details of a newly admitted student (Name, Roll No, Department, Fees).
+Write a C++ program using Class and Object to read and display this student’s details"
+
+program:
+#include <iostream>
+using namespace std;
+
+class Student {
+private:
+    string name;
+    int rollNo;
+    string department;
+    float fees;
+
+public:
+    void getData() {
+        cout << "Enter Student Name: ";
+        getline(cin, name);
+        cout << "Enter Roll Number: ";
+        cin >> rollNo;
+        cin.ignore(); 
+        cout << "Enter Department: ";
+        getline(cin, department);
+        cout << "Enter Fees: ";
+        cin >> fees;
+    }
+
+    void displayData() {
+        cout << "\n--- Student Details ---\n";
+        cout << "Name: " << name << endl;
+        cout << "Roll Number: " << rollNo << endl;
+        cout << "Department: " << department << endl;
+        cout << "Fees: " << fees << endl;
+    }
+};
+
+int main() {
+    Student s;
+    s.getData();
+    s.displayData();
+    return 0;
+}
+
+output:
+Enter Student Name: John
+Enter Roll Number: 101
+Enter Department: CSE
+Enter Fees: 55000
+
+--- Student Details ---
+Name: John
+Roll Number: 101
+Department: CSE
+Fees: 55000
+
+
